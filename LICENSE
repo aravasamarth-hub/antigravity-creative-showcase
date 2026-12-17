@@ -2,6 +2,12 @@ MIT License
 
 Copyright (c) 2026 Arava Samarth
 
+Scope Note: This MIT License applies to all original TypeScript/React/CSS/HTML/Node
+web components, documentation, and orchestration utilities in this repository
+EXCEPT subdirectories carrying an explicit separate license notice (specifically
+`blender-gpl3/`, whose Blender `bpy` Python scripts are distributed under
+`GPL-3.0-or-later`; see `blender-gpl3/LICENSE` and `THIRD_PARTY_NOTICES.md`).
+
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
 in the Software without restriction, including without limitation the rights

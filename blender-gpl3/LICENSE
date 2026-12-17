@@ -1,0 +1,3 @@
+Files in blender-gpl3/ interface with Blender's Python API (`bpy`) and are licensed
+under the GNU General Public License v3.0 or later (SPDX: GPL-3.0-or-later).
+See https://www.gnu.org/licenses/gpl-3.0.txt for full license terms.

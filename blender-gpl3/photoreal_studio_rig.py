@@ -1,5 +1,7 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
 """
 Antigravity Creative Studio — Upgraded Photorealistic Blender 5.3+ Production Template (v2 Refined)
+(Requires Blender `bpy` Python API — distributed under GPL-3.0-or-later)
 Improvements from visual critique:
 - Real hollow stepped lens hood + matte black anti-reflective inner baffle + recessed multi-element glass
 - Fine bead-blasted anodized micro-grain (Scale=320) instead of blotchy macro noise

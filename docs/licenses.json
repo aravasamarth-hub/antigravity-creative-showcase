@@ -1,0 +1,31 @@
+{
+  "schema": "licenses-1.0",
+  "last_verified_date": "2026-12-18",
+  "policy": "Zero mandatory paid/proprietary dependencies. Public showcase uses strictly OSI-approved or CC0 assets. Non-OSI tools require explicit review.",
+  "packages": [
+    {"name": "three", "license": "MIT", "category": "3d_webgl", "osi_approved": true, "public_showcase_ok": true, "installed_scope": "per-project"},
+    {"name": "@react-three/fiber", "license": "MIT", "category": "3d_react", "osi_approved": true, "public_showcase_ok": true, "installed_scope": "per-project"},
+    {"name": "@react-three/drei", "license": "MIT", "category": "3d_react", "osi_approved": true, "public_showcase_ok": true, "installed_scope": "per-project"},
+    {"name": "animejs", "license": "MIT", "category": "motion", "osi_approved": true, "public_showcase_ok": true, "installed_scope": "per-project"},
+    {"name": "motion", "license": "MIT", "category": "motion_react", "osi_approved": true, "public_showcase_ok": true, "installed_scope": "per-project"},
+    {"name": "lenis", "license": "MIT", "category": "smooth_scroll", "osi_approved": true, "public_showcase_ok": true, "installed_scope": "per-project"},
+    {"name": "pixi.js", "license": "MIT", "category": "canvas_2d_webgl", "osi_approved": true, "public_showcase_ok": true, "installed_scope": "per-project"},
+    {"name": "babylonjs", "license": "Apache-2.0", "category": "3d_engine", "osi_approved": true, "public_showcase_ok": true, "installed_scope": "per-project"},
+    {"name": "p5", "license": "LGPL-2.1", "category": "generative_art", "osi_approved": true, "public_showcase_ok": true, "installed_scope": "per-project"},
+    {"name": "@dimforge/rapier3d-compat", "license": "Apache-2.0", "category": "physics_3d", "osi_approved": true, "public_showcase_ok": true, "installed_scope": "per-project"},
+    {"name": "matter-js", "license": "MIT", "category": "physics_2d", "osi_approved": true, "public_showcase_ok": true, "installed_scope": "per-project"},
+    {"name": "@theatre/core", "license": "Apache-2.0", "category": "timeline_3d", "osi_approved": true, "public_showcase_ok": true, "installed_scope": "per-project"},
+    {"name": "shadcn/ui + radix-ui", "license": "MIT", "category": "ui_components", "osi_approved": true, "public_showcase_ok": true, "installed_scope": "per-project"},
+    {"name": "playwright", "license": "Apache-2.0", "category": "qa_browser", "osi_approved": true, "public_showcase_ok": true, "installed_scope": "D:\\antigravity-tools"},
+    {"name": "axe-core", "license": "MPL-2.0", "category": "qa_a11y", "osi_approved": true, "public_showcase_ok": true, "installed_scope": "per-project"},
+    {"name": "Blender 5.3.1", "license": "GPL-3.0", "category": "3d_dcc", "osi_approved": true, "public_showcase_ok": true, "installed_scope": "D:\\antigravity-tools\\blender"},
+    {"name": "Godot 4.8-stable", "license": "MIT", "category": "game_engine", "osi_approved": true, "public_showcase_ok": true, "installed_scope": "D:\\antigravity-tools\\godot"},
+    {"name": "FFmpeg 9.1", "license": "GPL-3.0 (full_build)", "category": "media", "osi_approved": true, "public_showcase_ok": true, "installed_scope": "winget"},
+    {"name": "Kdenlive 26.08.3", "license": "GPL-3.0", "category": "video_editor", "osi_approved": true, "public_showcase_ok": true, "installed_scope": "D:\\antigravity-tools\\kdenlive"},
+    {"name": "Poly Haven / ambientCG", "license": "CC0 1.0", "category": "hdri_pbr_assets", "osi_approved": true, "public_showcase_ok": true, "installed_scope": "D:\\antigravity-tools\\creative-assets"},
+    {"name": "gsap", "license": "Standard No-Charge License (Webflow)", "category": "motion", "osi_approved": false, "public_showcase_ok": false, "notes": "Not OSI open-source; keep out of OSI public showcase dependencies; use animejs/motion/lenis by default."},
+    {"name": "remotion", "license": "Remotion License (Free <=3 team)", "category": "video_react", "osi_approved": false, "public_showcase_ok": false, "notes": "Free tier capped at <=3 person teams; commercial restrictions above threshold."},
+    {"name": "@rive-app/canvas", "license": "MIT (runtime) / Proprietary (editor tiers)", "category": "vector_state_machine", "osi_approved": true, "public_showcase_ok": true, "notes": "Runtime is MIT; authoring editor is external SaaS."},
+    {"name": "kokonutui", "license": "MIT (core) / Commercial Pro tier", "category": "ui_components", "osi_approved": false, "public_showcase_ok": false, "notes": "Verify per-component MIT status; skip paid Pro components."}
+  ]
+}

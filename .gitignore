@@ -1,0 +1,13 @@
+node_modules/
+dist/
+.qa-evidence/
+__pycache__/
+*.pyc
+*.blend
+*.glb
+*.mp4
+*.hdr
+*.exr
+.env
+*.key
+*.pem

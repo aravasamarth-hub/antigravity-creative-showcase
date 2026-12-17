@@ -1,0 +1,15 @@
+# Creative Medium Selection Decision Matrix
+
+Select the rendering medium that delivers maximum visual fidelity and emotional clarity within the target device performance budget—never force 3D or video where crisp typography and SVG win.
+
+| Medium | Best Used For | Fidelity / Craft Ceiling | Perf & Payload Budget | Mandatory Fallbacks |
+| :--- | :--- | :--- | :--- | :--- |
+| **CSS + View Transitions + Scroll-Driven CSS** | Editorial sites, SaaS UIs, typography reveals, route transitions, micro-interactions | Crisp 60/120 Hz native vector & type | `< 30 KB` CSS; compositor-only (`transform`, `opacity`, `clip-path`) | Instant state swap under `prefers-reduced-motion: reduce` |
+| **SVG + Anime.js** | Logo marks, line-draw diagrams, morphing badges, kinetic editorial glyphs, interactive graphs | Infinite resolution crisp vector precision | `< 200` animated DOM nodes per stage; batch transforms | Static final SVG frame on reduced motion |
+| **Canvas 2D / PixiJS** | Generative particle fields, fluid/ink trails, 1,000+ 2D sprites, interactive audio/data visualizers | High-density 60 FPS procedural graphics | `devicePixelRatio` capped at `2`; pause when offscreen (`IntersectionObserver`) | Static rendered poster / reduced particle count |
+| **Real-Time WebGL (Three.js / R3F / Drei)** | Interactive 3D product configurators, camera-orbit experiences, custom GLSL shaders, spatial UI | Physically-based IBL/HDRI + PBR + post-processing | `< 100k` triangles, `< 2–4 MB` meshopt/Draco GLB, `PMREM` HDRI, `>= 30–60 FPS` | Poster PNG + CSS parallax if WebGL unavailable or `webglcontextlost` |
+| **WebGPU (with WebGL2 Fallback)** | Compute-heavy particle physics, procedural fluid/cloth sims, custom WGSL shaders on supported Chromium | Cutting-edge GPU compute + rendering | Feature-detect `navigator.gpu` cleanly | Automatic Three.js WebGL2 renderer or static fallback |
+| **Pre-Rendered Video (`Blender Cycles` -> `FFmpeg`)** | Photorealistic product films, complex glass/caustics/cloth/hair, automotive/architectural hero loops | Cinema-grade raytraced photorealism (`AgX`, DOF, volumetrics) | H.264/VP9 `< 4–8 MB` hero loop, `playsinline muted loop`, `preload="metadata"` | High-res AVIF/WebP poster image + reduced-motion still frame |
+| **Scroll-Controlled Image Sequence** | Apple-style scroll-scrubbed hardware disassembly, photorealistic turntable tied 1:1 to scroll | Raytraced Blender quality with zero runtime GPU geometry cost | `60–120` WebP/AVIF frames (`~2–5 MB` progressive preload), Canvas drawImage | Poster frame + discrete section keyframes |
+| **Game Engine (`Godot 4.8`)** | Full interactive games, physics simulations, multi-level spatial worlds | Native Vulkan Forward+ / Web export | `>= 60 FPS` desktop target; uncompressed `.glb` assets from Blender | Clear hardware/browser WebGL2 compatibility note |
+| **Hybrid Architecture** | Flagship brand sites (e.g., Blender hero video/sequence + HTML editorial typography + WebGL micro-canvas) | Highest perceptual polish with tight runtime budget | Isolate heavy canvas behind viewport observer; lazy-load secondary assets | Clean HTML/CSS layer remains 100% legible without GPU |

@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MIT
 import React, { useRef, useState } from 'react';
 import { motion } from 'motion/react';
 

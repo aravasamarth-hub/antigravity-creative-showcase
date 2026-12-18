@@ -80,7 +80,7 @@ function App() {
       `}</style>
 
       <header style={{ borderBottom: '1px solid rgba(17,17,17,0.12)', padding: '1rem 1.75rem', display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: 12 }}>
-        <span className="mono" style={{ fontSize: 12, letterSpacing: '0.1em' }}>ANTIGRAVITY CREATIVE PLAYGROUND · 16 MIT MODULES</span>
+        <span className="mono" style={{ fontSize: 12, letterSpacing: '0.1em' }}>ANTIGRAVITY CREATIVE PLAYGROUND · 15 MIT WEB + 1 GPL-3.0 BLENDER</span>
         <div style={{ display: 'flex', flexWrap: 'wrap', gap: 6 }}>
           {CATEGORIES.map((c) => (
             <button

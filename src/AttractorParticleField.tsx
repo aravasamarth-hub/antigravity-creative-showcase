@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MIT
 import React, { useEffect, useRef } from 'react';
 
 export interface AttractorParticleFieldProps {

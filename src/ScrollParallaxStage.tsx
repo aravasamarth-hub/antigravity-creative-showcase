@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MIT
 import React, { useEffect, useRef, useState } from 'react';
 
 export interface ScrollParallaxStageProps {
